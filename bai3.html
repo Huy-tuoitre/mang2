@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+let input = prompt("Nhập chuỗi");
+let array = input.split('');
+let result = [] ;
+for (let i = 0; i < array.length; i++) {
+    if (array[i] === array[i].toUpperCase()) {
+        result.push(array[i].toLowerCase());
+    }else {
+        result.push(array[i].toUpperCase());
+    }
+}
+let finalString = result.join('');
+alert(finalString);
+</script>
+</body>
+</html>

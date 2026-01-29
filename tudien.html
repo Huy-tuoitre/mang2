@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<script>
+    let input = prompt('Nhập từ cần tìm kiếm' );
+     let tudien = ["deploy", "syntax", "repository"] ;
+     let dich = ["triển khai","cú pháp","kho chứa"];
+    let index = tudien.indexOf(input);
+    if (index !== -1 ){
+        vietnamese = dich[index];
+        alert ("Từ " + input + " có nghĩa là " + vietnamese);
+    } else {
+        alert ("Không tìm thấy đâu nha")
+    }
+</script>
+</body>
+</html>
